@@ -19691,5 +19691,33 @@
     "license": "MIT",
     "avatarUrl": "https://avatars.githubusercontent.com/u/Print3M?v=4",
     "githubDescription": "Weaponize DLL hijacking by generating proxy DLLs with matching EATs."
+  },
+  {
+    "slug": "h1dr4-agent-toolkit",
+    "name": "H1DR4 Agent Toolkit",
+    "description": "JavaScript client for retrieving public investigation dossiers and source-linked evidence through the hosted H1DR4 MCP API",
+    "category": "osint-general",
+    "language": "JavaScript",
+    "platform": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "github": "nativ3ai/H1DR4",
+    "tags": [
+      "osint",
+      "public-records",
+      "evidence",
+      "mcp"
+    ],
+    "license": "MIT",
+    "longDescription": "The open-source Node.js client retrieves public H1DR4 cases and their evidence updates, including source URLs, attachments, and timeline records. Public case reads require no account or API key. The client depends on the hosted H1DR4 service. Private workspace features have separate access requirements.",
+    "installCommand": "npm install @h1dr4/agent-toolkit",
+    "website": "https://h1dr4.dev/cases",
+    "documentation": "https://github.com/nativ3ai/H1DR4#readme",
+    "useCases": [
+      "Retrieve a public dossier and inspect its source-linked evidence",
+      "Check the provenance of a public case timeline before citing it"
+    ]
   }
 ]
